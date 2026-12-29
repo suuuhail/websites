@@ -23,7 +23,7 @@ The code belongs to my clients, so this page links to the live sites instead of 
 | [Chachoos General Trading](https://chachoosgeneraltrading1.ae) | UAE | Clothing | Brought the shop online with its clothing ranges, a gallery and contact details |
 | [Wedding gallery](https://swedsf.vernatix.com) | UAE | Private client | Created an online gallery for the couple's wedding photos |
 | [Royal Tech Driving School](https://royaltechdrivingschool.com) | Kerala, India | Driving school | Built a WordPress site that introduces the instructors and puts WhatsApp one tap away |
-| [Golden Dayz 7](https://goldendayz7.com) | Kerala, India | Travel | Built a site that presents tours across India, from honeymoons to industrial visits |
+| [Golden Dayz 7](https://goldendayz7.com) | Kerala, India | Travel | Built a travel site that sells India one trip at a time, from honeymoon escapes to industrial visits |
 | [Farha Salim](https://farhasalim.in) | Kerala, India | AI product manager | Built a portfolio and blog that tell the story of a career in AI |
 
 ## Cloudy
